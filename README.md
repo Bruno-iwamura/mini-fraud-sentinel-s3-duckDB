@@ -51,7 +51,7 @@ WSL2 (recomendado)
 2. Instalação
 Bash
 # Clonar o repositório
-git clone https://github.com/seu-usuario/mini-fraud-sentinel.git
+git clone https://github.com/Bruno-iwamura/mini-fraud-sentinel-s3-duckDB
 
 # Criar e ativar ambiente virtual
 python3 -m venv venv
