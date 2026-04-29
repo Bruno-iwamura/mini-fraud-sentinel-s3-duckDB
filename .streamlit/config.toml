@@ -1,0 +1,6 @@
+[theme]
+primaryColor = "#F63366"  # Cor dos botões e destaques
+backgroundColor = "#0E1117" # Cor do fundo da página
+secondaryBackgroundColor = "#262730" # Cor da sidebar
+textColor = "#FFFFFF" # Cor do texto
+font = "sans serif"

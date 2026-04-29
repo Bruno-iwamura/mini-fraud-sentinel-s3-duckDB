@@ -1,0 +1,23 @@
+# Ambientes Virtuais
+venv/
+.env
+
+# DuckDB (O banco de dados é gerado pelo pipeline, não sobe para o git)
+*.duckdb
+*.duckdb.wal
+
+# Airflow (Arquivos gerados automaticamente)
+airflow/
+logs/
+*.pid
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Dados locais
+data/
+data_lake/
+
+docker-compose.yml
+Dockerfile
